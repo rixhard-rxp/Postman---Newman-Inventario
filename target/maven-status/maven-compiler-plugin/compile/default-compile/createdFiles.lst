@@ -1,0 +1,5 @@
+com/sena/inventario/service/InventarioService.class
+com/sena/inventario/repository/InventarioRepository.class
+com/sena/inventario/InventarioApplication.class
+com/sena/inventario/controller/InventarioController.class
+com/sena/inventario/model/ProductoInventario.class
